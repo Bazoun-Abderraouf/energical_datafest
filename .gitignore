@@ -1,0 +1,14 @@
+# Ignore all data
+data/
+*.csv
+*.json
+
+# Ignore Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Ignore Jupyter Notebook outputs/checkpoints
+.ipynb_checkpoints
